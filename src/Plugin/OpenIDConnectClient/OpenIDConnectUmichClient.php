@@ -121,7 +121,7 @@ class OpenIDConnectUmichClient extends OpenIDConnectClientBase {
   /**
    * {@inheritdoc}
    */
-  public function submitConfigurationForm(array &$form, FormStateInterface $form_state) {
+  public function submitConfigurationForm(array &$form, FormStateInterface $form_state): void {
     $client_id = $form_state->getValue('client_id');
     if ($client_id) {
       // Remove newlines and leading/trailing whitespace.
